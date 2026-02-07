@@ -32,3 +32,5 @@ The server exposes calculator and matrix services, handling all computation logi
 It serves as a solid foundation for understanding real-world distributed applications and enterprise-level client–server systems.
 
 📽️ Check the demo image/video below to see the distributed calculator in action.
+![ezgif com-video-to-gif-converter (2)](https://github.com/user-attachments/assets/ddd41baf-a388-4345-8670-d9e0f66c004b)
+
